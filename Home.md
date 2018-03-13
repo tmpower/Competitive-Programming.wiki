@@ -38,7 +38,6 @@ Welcome to the Competitive-Programming wiki!
 ## Deprecated
 | short_name | description |
 | --- | --- |
-## E-Commerce
 ## Filetransfer
 | short_name | description |
 | --- | --- |
@@ -231,8 +230,6 @@ Welcome to the Competitive-Programming wiki!
 | telnet | Telnet (teletype network) is a network protocol used on the Internet or local area networks to provide a bidirectional interactive communications facility. |
 | vnc | VNC is the protocol of a corresponding application to access the graphical user interface/desktop of remote systems. |
 | xdmcp | XDMCP is a Display Manager Control Protocol for the X window system. |
-## Sharehosting
-## Social
 ## Streaming
 | short_name | description |
 | --- | --- |
