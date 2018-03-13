@@ -39,8 +39,6 @@ Welcome to the Competitive-Programming wiki!
 | short_name | description |
 | --- | --- |
 ## E-Commerce
-| short_name | description |
-| --- | --- |
 ## Filetransfer
 | short_name | description |
 | --- | --- |
@@ -234,11 +232,7 @@ Welcome to the Competitive-Programming wiki!
 | vnc | VNC is the protocol of a corresponding application to access the graphical user interface/desktop of remote systems. |
 | xdmcp | XDMCP is a Display Manager Control Protocol for the X window system. |
 ## Sharehosting
-| short_name | description |
-| --- | --- |
 ## Social
-| short_name | description |
-| --- | --- |
 ## Streaming
 | short_name | description |
 | --- | --- |
